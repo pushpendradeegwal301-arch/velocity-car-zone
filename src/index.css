@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0f172a;
+  --color-accent: #f59e0b;
+  --color-surface: #f8fafc;
+  --font-sans: "Inter", "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-surface text-slate-700 antialiased; }
+  h1, h2, h3, h4 { @apply text-primary tracking-tight; }
+  button, a { @apply focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent; }
+}
+
+@layer components {
+  .container-site { @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8; }
+  .section-pad { @apply py-16 sm:py-20 lg:py-24; }
+  .card { @apply rounded-2xl border border-slate-200 bg-white shadow-sm; }
+  .input { @apply w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-primary outline-none transition focus:border-accent focus:ring-4 focus:ring-amber-100; }
+}
